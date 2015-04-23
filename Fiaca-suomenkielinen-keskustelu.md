@@ -1,0 +1,1 @@
+Fiacan kehitykseen liittyvää keskustelua suomeksi.
